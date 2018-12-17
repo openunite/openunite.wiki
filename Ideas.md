@@ -7,3 +7,4 @@
 * Integrate with an OS Slack alternative
 * Global Sponsor: Pay meetups to show a sponsor and help them cover costs. Hubs get to keep a % to cover theirs
 * Host Sponsor
+* Event organization: Vote available dates among organizers and hosts, host request, host request approval/denial, sponsor request 
