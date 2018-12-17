@@ -5,3 +5,5 @@
 * Users can choose share or not contact information with organizers (organizers may require it though)
 * Create a hosted version
 * Integrate with an OS Slack alternative
+* Global Sponsor: Pay meetups to show a sponsor and help them cover costs
+* Host Sponsor
