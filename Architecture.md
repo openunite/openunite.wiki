@@ -3,10 +3,12 @@ SPA + RESTful API both running on Docker
 
 ### Frontend
 Main language: Typescript
+
 UI frameworks: React, Blueprint, SASS
 
 ### Backend
 Main language: Typescript
+
 Framework: Koa
 
 
