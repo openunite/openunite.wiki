@@ -1,5 +1,5 @@
 ## General
-SPA + RESTful API running on Docker
+SPA + RESTful API both running on Docker
 
 ### Frontend
 Main language: Typescript
