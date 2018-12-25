@@ -11,6 +11,8 @@ Main language: Typescript
 
 Framework: Koa
 
+Database: PostgreSQL
+
 
 ## Sync
 Data from remote hubs is sync'd to the local DB. Event searches is always over remote copies and not to remote services. 
